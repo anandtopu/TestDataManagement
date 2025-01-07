@@ -1,0 +1,6 @@
+mysql-connector-python
+Faker
+pydantic
+email-validator
+setuptools
+apache-airflow

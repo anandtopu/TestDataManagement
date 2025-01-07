@@ -1,0 +1,4 @@
+# datahub_config.yml
+datahub:
+  rest:
+    server: http://localhost:9002  # Replace with your DataHub server URL
