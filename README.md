@@ -1,3 +1,5 @@
+# Test Data Generator for MySQL
+
 ## Overview
 
 This project is a Python package that generates random data for a MySQL database. It uses the Faker library to generate the data and the mysql-connector-python library to interact with the database.
@@ -143,3 +145,8 @@ Deploy the DAG:
 1. Save the data_generation_dag.py file in the dags folder of your Airflow installation.
 2. Start the Airflow scheduler and web server to see and manage your DAG.
 3. This setup will ensure that your data generation script runs every two weeks on Sunday using Apache Airflow.
+
+## Related projects
+
+- [synthgen](https://github.com/anandtopu/synthgen-synthic-data): synthetic data for Databricks pipelines
+- [Data Validation Framework](https://github.com/anandtopu/data-validation-framework): validate and reconcile data migrations
